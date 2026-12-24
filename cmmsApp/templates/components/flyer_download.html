@@ -1,0 +1,18 @@
+{% load static %}
+<style>
+  .flyer-download{
+    display:flex; flex-wrap:wrap; justify-content:center; align-items:center;
+    gap:14px; padding:40px 20px; text-align:center;
+    font-size:18px; color:#1f2622;
+  }
+  .flyer-download__btn{
+    display:inline-block; padding:12px 26px; border-radius:10px;
+    background:#becb0a; color:#1f2622; font-weight:700; text-decoration:none;
+  }
+  .flyer-download__btn:hover{ background:#1f2622; color:#fff; }
+</style>
+
+<section class="flyer-download" aria-label="Download product flyer">
+  <span>Download a copy of the {{ flyer_title }}:</span>
+  <a class="flyer-download__btn" href="{% static flyer_file %}" download>Download Flyer</a>
+</section>
